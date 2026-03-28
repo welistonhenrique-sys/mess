@@ -1,0 +1,5 @@
+mess_env/
+__pycache__/
+*.pyc
+relatorios/
+
